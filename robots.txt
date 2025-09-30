@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.dowellmachines.com/sitemap.xml
